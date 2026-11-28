@@ -103,8 +103,8 @@ const catalogSchema = {
 		<!-- Único H1 semántico para SEO en la vista de Catálogo -->
 		<h1 class="sr-only">Catálogo y Tienda E-commerce de Repuestos de Computación e Impresoras en Santiago | SERVITECNOLOGY</h1>
 
-		<!-- Migas de pan (Breadcrumbs) para usuarios y Googlebot -->
-		<div class="relative z-30 max-w-7xl mx-auto px-4 sm:px-6 pt-24 sm:pt-28 pb-1">
+		<!-- Migas de pan (Breadcrumbs) preservadas para Googlebot / Schema.org y ocultas visualmente para eliminar ruido -->
+		<div class="sr-only">
 			<Breadcrumbs items={[
 				{ label: 'Inicio', href: '/' },
 				{ label: 'Catálogo de Repuestos' }
