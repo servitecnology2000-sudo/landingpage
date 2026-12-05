@@ -164,14 +164,14 @@ const productSchema = product ? {
 				<script type="application/ld+json" is:inline set:html={JSON.stringify(productSchema)} />
 			)}
 			
-			<main class="relative bg-black min-h-screen py-20 border-b border-white/5">
+			<main class="relative bg-black min-h-screen pt-4 sm:pt-6 pb-20 border-b border-white/5">
 		<!-- Background Glows -->
 		<div class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-brand-cyan/5 rounded-full blur-[120px] pointer-events-none"></div>
 		<div class="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-brand-green/5 rounded-full blur-[120px] pointer-events-none"></div>
 
-		<div class="relative z-10 mx-auto max-w-5xl px-6 w-full mt-8">
-			<!-- Breadcrumbs con datos estructurados JSON-LD BreadcrumbList -->
-			<div class="mb-6">
+		<div class="relative z-10 mx-auto max-w-5xl px-6 w-full">
+			<!-- Migas de pan preservadas para Googlebot / Schema.org y ocultas visualmente para evitar ruido -->
+			<div class="sr-only">
 				<Breadcrumbs items={[
 					{ label: 'Inicio', href: '/' },
 					{ label: 'Repuestos', href: '/repuestos' },
